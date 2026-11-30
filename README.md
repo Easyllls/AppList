@@ -1549,6 +1549,7 @@
 <details>
 <summary>💻 <strong>Windows</strong></summary>
 
+- [Argus](https://pan.baidu.com/s/1VPvo_219uVlJm-Qq2vcYsQ?pwd=6666)：基于 Rust + GPUI Kit 开发的 Windows 开源增强型任务管理器，用 Rust 直接读取 Windows 原生接口，界面由 GPU 绘制。集成进程管理、CPU/GPU 硬件监控、性能分析、服务与启动项管理、网络连接监控及资源历史回溯等功能，兼具轻量化与原生界面体验。
 - [短剧](https://pan.baidu.com/s/1xCJ3Y43TYyvSsvA49l46yg?pwd=6666)
   - ApexDrama：第三方红果短剧客户端，免登录、匿名设备直连，无需账号即可看全站。免广告、免费使用，支持真人剧、AI漫剧、AI短剧等多种短剧。支持Windows和安卓双端播放
   - 红果短剧：Android TV及桌面平台的红果短剧客户端，提供遥控器适配、短剧浏览、账号同步、多播放引擎
