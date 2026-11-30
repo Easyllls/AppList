@@ -773,6 +773,7 @@
   - 充电加速：尽可能的让手机满血快充。配置文件在/data/adb/turbo-charge/option.txt
   - GengChao🔥快充模块⚡(二改)：5000mA超高电流充电，实测充电器输出最高可达37.5W，持续功率维持在30W左右(旗舰版修复无线充电功能)，同时在非充电状态下快充模块保持低性能开销运行
 - [MIUI｜HyperOS](https://pan.baidu.com/s/1kGIzA5I-qyqQ7fvIdwIrKA?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzvQCs_yHI3b2xiXKrYD4rhA1?pwd=abz7#) [夸克](https://pan.quark.cn/s/df4935c64241?pwd=Ee3w)：以下模块仅适用于小米设备
+  - 拟步：在系统计步库上模拟步数，让第三方应用读取到自然、可追溯的步数数据：总步数 = 真实步数 + 模块写入，每一条写入都记进账本，随时可查、可撤销。通过 KernelSU / Magisk 与 WebUI 管理运行状态与全部配置。
   - DarkMode Evolution：为 MIUI 14/13 补全第三方应用深色模式
   - HyperOS Launcher：增强版 HyperOS 启动器，带来改进的模糊效果、部件支持、堆叠最近应用、Dock 背景以及多种自定义选项，提供更精致的用户体验。已针对所有设备优化，实现更流畅的性能和更多功能。
   - Modded Security Center：增强 HyperOS 安全中心，基于 Android 14 及以上的 ROM，需要先安装 RemoveApkProtection 模块
