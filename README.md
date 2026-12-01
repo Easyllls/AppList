@@ -1581,6 +1581,7 @@
 - [gocron](https://pan.baidu.com/s/1oaw3mhs0zMacR_hXcXwiZg?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-hh3uHDcwSxi5kB6urUsKsA1?pwd=24v8#) [夸克](https://pan.quark.cn/s/cfe28568f0e8?pwd=wgMU)：轻量级定时任务管理平台，通过 Web 界面集中管理 Shell/HTTP 任务，支持秒级调度、失败重试、任务依赖、日志监控和多节点执行。
 - [WindowTabs](https://pan.baidu.com/s/1aMrJ0LVZ2WD7VVS-pq_j8A?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-hfxbIhGyeboI_F_3CQOruA1?pwd=9vx3#) [夸克](https://pan.quark.cn/s/bef8060f83f5?pwd=GPRn)：可将多个应用窗口合并为类似浏览器标签页的形式，提高多任务处理效率。
 - [文件管理器](https://pan.baidu.com/s/1J8FuARmRvC3zYqgBwlysbQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-h_sa_I3K2Mo1C6W2tgT6wA1?pwd=j5n8#) [夸克](https://pan.quark.cn/s/be2a3ee06bcf?pwd=RnJn)
+  - Arke：一款基于 Rust 开发、采用 GPU 渲染的高性能 Windows 文件管理器，支持多标签页、双窗格、实时全盘搜索、文件快速预览、WebDAV/SFTP、压缩包管理及高效文件操作，主打流畅、轻量与低资源占用。
   - Explorer++（Explorerpp）：轻量的多标签文件管理器
   - QTTabBar：在 Windows 资源管理器中使用多标签功能
 - [Project Graph](https://pan.baidu.com/s/1CYL8Ahi5fnKJkjq7A_4A5g?pwd=6666)：一款功能丰富、高效易用的桌面级节点图绘制工具。它支持快速创建多种类型的图表，帮助用户在头脑风暴、教学设计、项目规划等场景中快速构思并直观呈现。
