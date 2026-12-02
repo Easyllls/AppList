@@ -1785,7 +1785,7 @@
 - [KeyStats](https://pan.baidu.com/s/1j2RGSdc13MRYzltl45EdOQ?pwd=6666)：键盘鼠标轨迹统计菜单栏应用
 - [远程桌面](https://pan.baidu.com/s/1ft53kAFSFCXqZ5fUSjcAQA?pwd=6666)
   - CrossDesk：轻量、跨平台的远程桌面，让你从电脑、浏览器、手机或终端（桌面 CLI）连接远端电脑，也能通过桌面墙集中查看与操控多台设备。项目基于 MiniRTC，支持自托管。
-  - RustDesk
+  - RustDesk：开源的跨平台远程桌面应用
 - [自动化工具](https://pan.baidu.com/s/19mnt4CbFnEwXRw17tWNR3Q?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-j-s1AfhDlvzw4Yd_eDFlqA1?pwd=e8p4#) [夸克](https://pan.quark.cn/s/3bc129f9e3ec?pwd=KtqD)
   - FingerLike：简单的基于 Flutter 构建的鼠标连点器
   - 点点精灵：专业的 Windows 自动化操作软件
