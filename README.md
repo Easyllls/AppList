@@ -562,6 +562,7 @@
   - 炼妖壶：功能强大的应用双开工具
 - [魔法分享](https://pan.baidu.com/s/18UXemegjihJMbCMJaFGrcA?pwd=6666)：帮你快速地分享Web中的内容和图片
 - [远程桌面](https://pan.baidu.com/s/1YcE1aLxycnFzrs9RR4bHYA?pwd=6666)
+  - CrossDesk：轻量、跨平台的远程桌面，让你从电脑、浏览器、手机或终端（桌面 CLI）连接远端电脑，也能通过桌面墙集中查看与操控多台设备。项目基于 MiniRTC，支持自托管。
   - RustDesk：开源的跨平台远程桌面应用
 - [听书](https://pan.baidu.com/s/10_U9fZHYIF2uIciM2xajsg?pwd=6666)
   - Voice：专注于用户体验的极简本地有声书播放器，以可靠、简单为核心。
