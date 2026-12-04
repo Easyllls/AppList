@@ -1302,6 +1302,8 @@
   - 红薯猪手
   - 小红书+
 - [微信](https://pan.baidu.com/s/19gJIzQ_eb321uYIJz3PrNQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzt9eZU47t0DRLz38Ioz211A1?pwd=zb22#) [夸克](https://pan.quark.cn/s/c3b8965b11f9?pwd=bk4r)
+  - Lokk：微信全能体验增强模块，提供消息保护、聊天增强、会话分组、界面美化、实用工具、在线插件扩展（本项目是 vip772/OKK 的开源二次修改版，由 lovkem1 独立维护，与原作者及官方项目无关联）
+  - ZilinVchat：我的微信我做主，微信增强模块，提供消息防撤回、语音转发与倍速、聊天记录导出、批量已读及界面自定义等功能。
   - Wren：微信娱乐性拓展模块，基于 libxposed API 102 开发
   - quality：微信增强模块，提供消息防撤回、复读、语音转发与时长自定义、聊天气泡自定义及消息详情等功能，并持续修复兼容性问题。
   - OKK：基于 LSPosed / Xposed 的微信全能体验增强模块，提供消息保护、聊天增强、会话分组、界面美化、实用工具、在线插件扩展
