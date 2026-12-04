@@ -32,6 +32,7 @@
 <details>
 <summary>📱 <strong>Android</strong></summary>
 
+- [肉呆去广告](https://pan.baidu.com/s/1viqjjHPSksyDNya3WNNAnw?pwd=6666)：关掉安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
 - [CleanYourTV Next](https://pan.baidu.com/s/1veVF37PN6ltbWkV_1CnYNw?pwd=6666)：Android TV 管理工具，通过局域网 ADB 连接电视或电视盒子，无需 Root、无需电脑，即可在手机上管理电视桌面、应用、文件及系统设置。
 - [FPS Meter](https://pan.baidu.com/s/1Si6V7dzYJa7vbCOzwo2s7w?pwd=6666)：一款高性能、轻量级的 Android FPS 帧率监控工具。提供实时帧率悬浮显示，为手游和性能测试提供简洁直观的监控体验。
 - [AirPlay Server](https://pan.baidu.com/s/17EAqBkTighAxgaMm8FIoAA?pwd=6666)：一款功能完善、免费且开源的 Android AirPlay 实现，可将 Android 设备变成兼容 AirPlay 的显示器和扬声器，基于 UxPlay 构建。它是首个面向 Android 和 Android TV 的开源 AirPlay 2 接收器，兼容 iOS/iPadOS、macOS 设备以及其他发送端实现。
@@ -1558,6 +1559,7 @@
 <details>
 <summary>💻 <strong>Windows</strong></summary>
 
+- [肉呆去广告](https://pan.baidu.com/s/1THmapWexZ9yor57MKow5IA?pwd=6666)：关掉安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
 - [Argus](https://pan.baidu.com/s/1VPvo_219uVlJm-Qq2vcYsQ?pwd=6666)：基于 Rust + GPUI Kit 开发的 Windows 开源增强型任务管理器，用 Rust 直接读取 Windows 原生接口，界面由 GPU 绘制。集成进程管理、CPU/GPU 硬件监控、性能分析、服务与启动项管理、网络连接监控及资源历史回溯等功能，兼具轻量化与原生界面体验。
 - [短剧](https://pan.baidu.com/s/1xCJ3Y43TYyvSsvA49l46yg?pwd=6666)
   - ApexDrama：第三方红果短剧客户端，免登录、匿名设备直连，无需账号即可看全站。免广告、免费使用，支持真人剧、AI漫剧、AI短剧等多种短剧。支持Windows和安卓双端播放
