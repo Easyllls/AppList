@@ -49,6 +49,7 @@
 - [LuCI Mobile](https://pan.baidu.com/s/1hvUH5QmH-FZaCqr9MDCePw?pwd=6666) [夸克](https://pan.quark.cn/s/d7d30fc6fa70?pwd=rXL3)：远程管理你的 OpenWrt 路由器。监控客户端、网络接口和运行状态
 - [Torrent Search](https://pan.baidu.com/s/1XBGto84g5_VkIJ9-TGyzrA?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP--yS0aMQ_1GARObUPQQOVWA1?pwd=khwb#) [夸克](https://pan.quark.cn/s/3f0c94487e56?pwd=1Ei9)：一款可跨多个资源提供商搜索种子的 Android 应用，速度快、信息详细，并提供丰富的操作功能。
 - [各种第三方客户端](https://pan.baidu.com/s/1_XH2nwKMuLisoZmZe7d9Cw?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzpRjtftNeEsDVIDr0_PGHaA1?pwd=qxuh#) [夸克](https://pan.quark.cn/s/eb041b3e0dba?pwd=X8dC)
+  - MyGoolApk：一款独立开发的第三方酷安客户端。页面结构、交互和API以官方酷安iOS 16.7.4为基准。
   - ApexDrama：第三方红果短剧客户端，免登录、匿名设备直连，无需账号即可看全站。免广告、免费使用，支持真人剧、AI漫剧、AI短剧等多种短剧。支持Windows和安卓双端播放、观看数据与多设备同步
   - 红果独立版：红果短剧安卓客户端，集成红果账号登录，本地播放记录，本地收藏，支持倍速、自动连播，还原官方客户端播放方式
   - 短剧之家：多平台短剧聚合播放应用，内置红果短剧源，支持在线播放、自动连播、弹幕及离线缓存等功能。支持多设备使用，提供 WebDAV 播放记录同步，实现手机、电脑和电视无缝切换
@@ -1579,7 +1580,9 @@
 - [Mocreak](https://pan.baidu.com/s/1TBCoUIg9gqYgwE6Agq5NLA?pwd=6666)：一键自动化下载、安装、部署正版 Windows 和 Office 的办公增强工具。该工具完全免费、无广告、绿色、无毒、简约、高效、安全。
 - [BoxPlayer](https://pan.baidu.com/s/1S0rW6V0yYXry2h5fFmUavA?pwd=6666)：多网盘文件管理、媒体库、媒体服务器、音乐播放器和电子书阅读器
 - [青简](https://pan.baidu.com/s/14jrCHfB1NAonHzMWnFPfaw?pwd=6666) [夸克](https://pan.quark.cn/s/d34311caa761?pwd=2mA9)：使用 Rust 开发的开源拼音输入法。整句输入，候选由本机小模型重排。打字时，候选词旁多一条你正在学的语言的译词，不打断，不弹题。
-- [酷安](https://pan.baidu.com/s/1MXqanggwlLWGsEGb1sWhwQ?pwd=6666) [夸克](https://pan.quark.cn/s/92fb1d0b3e83?pwd=fJFn)：基于 Tauri 2、Vue 3 和 Rust 的非官方酷安桌面客户端。
+- [酷安](https://pan.baidu.com/s/1MXqanggwlLWGsEGb1sWhwQ?pwd=6666) [夸克](https://pan.quark.cn/s/92fb1d0b3e83?pwd=fJFn)
+  - MyGoolApk：一款独立开发的第三方酷安客户端。页面结构、交互和API以官方酷安iOS 16.7.4为基准。
+  - 酷安：基于 Tauri 2、Vue 3 和 Rust 的非官方酷安桌面客户端。
 - [知乎++](https://pan.baidu.com/s/1TxkFAWy2b7bg5aZ3t2GEjg?pwd=6666)：注重隐私和无广告的第三方开源知乎客户端，独创本地推荐算法，把内容推荐完全放在本地进行，为您提供和筛选高质量内容
 - [Office Tool Plus](https://pan.baidu.com/s/1jvmAgwsoU-vV3mtRUTATKA?pwd=6666)：功能全面的 Office 部署与管理工具，支持 Microsoft 365、Office、Visio、Project 的下载、安装、配置、激活、更新通道切换、卸载及故障修复等。 
 - [Celestia（天际遨游）](https://pan.baidu.com/s/1rD4us_OT1uCuSxYLvgwhxQ?pwd=6666) [夸克](https://pan.quark.cn/s/ac72e91a5a98?pwd=uFdk)：一款开源实时三维宇宙模拟/天文馆软件，可以在 3D 环境中探索太阳系、恒星、星系、行星、卫星和航天器，并支持自由缩放、飞行、查看天体信息以及自定义天体数据。
