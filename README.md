@@ -928,6 +928,7 @@
 <details>
 <summary>🛠 <strong>Xposed Module</strong></summary>
 
+- [不用内置浏览器打开](https://pan.baidu.com/s/1e010zUTU9__CVWUwcL2k0g?pwd=6666)：点击和复制链接可选择系统浏览器打开或直达跳转目标应用，支持规则导入和自定义规则
 - [Zen](https://pan.baidu.com/s/1au4u9z2lXL-wYhjC-IOgvQ?pwd=6666)：面向 红果免费短剧 / 红果免费漫剧 / PicACG / 抖音 / 小红书 的 体验增强模块（libxposed API 102）。
 - [ChatGPT 流光背景](https://pan.baidu.com/s/1NqcP1ssSa0dkxn1R2mFd4A?pwd=6666)：为 ChatGPT Android 添加循环流光彩色背景、控件及菜单磨砂、上下滚动边缘磨砂，并提供可选键盘黑色遮罩兼容。
 - [底栏液态玻璃](https://pan.baidu.com/s/1-qx_OGXgLpy3nw_4XW0MYA?pwd=6666)：为微信和 QQ 打造的 iOS 26 风格液态玻璃底部导航栏
