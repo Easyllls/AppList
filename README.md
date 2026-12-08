@@ -32,6 +32,8 @@
 <details>
 <summary>📱 <strong>Android</strong></summary>
 
+- [KuroCat](https://pan.baidu.com/s/12n4KHIMARFK9lSCYOTxnnA?pwd=6666)：免费开源的跨平台 2D/3D 桌面虚拟宠物与 AI 编程伴侣，采用 Rust + Tauri v2 构建。支持透明置顶桌宠、键盘动作同步、社区角色皮肤及饰品导入，还能通过 MCP 和 AI 编程代理连接，实时展示任务进度与交互状态。
+- [HaloTV 手机助手](https://pan.baidu.com/s/1IMVWmL8Q7RtavYRtNoIWXg?pwd=6666)：HaloTV 配套的 Android 手机端管理工具，通过家庭局域网连接 Android TV 设备，可在手机上完成电视桌面的安装、调试、状态检查及个性化管理，无需一直使用电视遥控器或电脑操作。
 - [肉呆去广告](https://pan.baidu.com/s/1viqjjHPSksyDNya3WNNAnw?pwd=6666)：关掉安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
 - [CleanYourTV Next](https://pan.baidu.com/s/1veVF37PN6ltbWkV_1CnYNw?pwd=6666)：Android TV 管理工具，通过局域网 ADB 连接电视或电视盒子，无需 Root、无需电脑，即可在手机上管理电视桌面、应用、文件及系统设置。
 - [FPS Meter](https://pan.baidu.com/s/1Si6V7dzYJa7vbCOzwo2s7w?pwd=6666)：一款高性能、轻量级的 Android FPS 帧率监控工具。提供实时帧率悬浮显示，为手游和性能测试提供简洁直观的监控体验。
