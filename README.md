@@ -1562,6 +1562,7 @@
 <details>
 <summary>💻 <strong>Windows</strong></summary>
 
+- [WinRust](https://pan.baidu.com/s/10hm6p2zQL5mIR5iKp0tNSQ?pwd=6666)：用 Rust 编写的 Windows 外壳：比系统自带的更快、更轻。 一批原生小程序（不用 .NET，不用 Electron）替换掉 Windows 的部件：任务栏、资源管理器、文件搜索、任务管理器，另外还有磁盘清理、磁盘占用图和图片查看器。一个安装程序全部装好，一个按钮全部卸掉。每一处改动都是可逆的：卸载会把原来的值放回去。
 - [虚拟机与模拟器](https://pan.baidu.com/s/10HcU1cxOdBFyPHwsHvpnfg?pwd=6666)
   - ApkStart：安卓应用运行器，基于独立 Android 14 模拟运行环境，支持双击 APK 一键安装、为每个应用创建独立窗口与桌面快捷方式，并提供文件双向同步、横竖屏自适应、Root、快照管理及智能诊断修复等功能。
   - WSABuilds：适用于 Win10和11的带有Play服务面具和KSU的安卓子系统
