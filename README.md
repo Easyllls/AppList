@@ -1562,6 +1562,10 @@
 <details>
 <summary>💻 <strong>Windows</strong></summary>
 
+- [虚拟机与模拟器](https://pan.baidu.com/s/10HcU1cxOdBFyPHwsHvpnfg?pwd=6666)
+  - ApkStart：安卓应用运行器，基于独立 Android 14 模拟运行环境，支持双击 APK 一键安装、为每个应用创建独立窗口与桌面快捷方式，并提供文件双向同步、横竖屏自适应、Root、快照管理及智能诊断修复等功能。
+  - WSABuilds：适用于 Win10和11的带有Play服务面具和KSU的安卓子系统
+  - WSL：在 Windows 上运行 Linux 命令行工具、实用程序和应用程序
 - [肉呆去广告](https://pan.baidu.com/s/1THmapWexZ9yor57MKow5IA?pwd=6666)：关掉安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
 - [Argus](https://pan.baidu.com/s/1VPvo_219uVlJm-Qq2vcYsQ?pwd=6666)：基于 Rust + GPUI Kit 开发的 Windows 开源增强型任务管理器，用 Rust 直接读取 Windows 原生接口，界面由 GPU 绘制。集成进程管理、CPU/GPU 硬件监控、性能分析、服务与启动项管理、网络连接监控及资源历史回溯等功能，兼具轻量化与原生界面体验。
 - [短剧](https://pan.baidu.com/s/1xCJ3Y43TYyvSsvA49l46yg?pwd=6666)
@@ -1749,7 +1753,6 @@
   - Mem Reduct：轻量级实时内存管理应用程序
   - Memory Cleaner 重制版：删除强制联网更新，并添加目前windows已有的所有清理内存方法。
   - WinMemoryCleaner：RAM清理工具，利用原生Windows功能优化内存区域。
-- [WSL](https://pan.baidu.com/s/1fLdSBoIDyVezU9j4QZpPxQ?pwd=6666)：在 Windows 上运行 Linux 命令行工具、实用程序和应用程序
 - [装机工具](https://pan.baidu.com/s/164_QO9sKijXea71VlktZ3A?pwd=6666)：
   - EasyRC：非常好用的一键全自动重装系统工具
   - FirPE：干净纯粹的第三方WinPE维护系统
@@ -1788,7 +1791,6 @@
   - Video2X Qt6：Video2X 的 Qt6 GUI
 - [Windows激活工具](https://pan.baidu.com/s/11JPOPhrp_Czj8mJNdP46sw?pwd=6666)
   - HEU KMS Activator：功能强大且易于使用的 Windows 和 Office 激活工具
-- [WSABuilds](https://pan.baidu.com/s/1xxczq5L0Xlmoyka5P3sWuw?pwd=6666)：适用于 Win10和11的带有Play服务面具和KSU的安卓子系统
 - [壁纸](https://pan.baidu.com/s/140ohMTVttUCMxgvrsYxoHg?pwd=6666)
   - Lively Wallpaper：由 WinUI 3驱动的动态桌面壁纸和屏幕保护程序
   - WinDynamicDesktop：根据一天中时间变化的动态壁纸
