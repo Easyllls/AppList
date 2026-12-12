@@ -933,6 +933,8 @@
 <details>
 <summary>🛠 <strong>Xposed Module</strong></summary>
 
+- [MultiRoute](https://pan.baidu.com/s/17ux5oVwrfPzVWdR8FtQIJA?pwd=6666)：分应用策略路由（含副卡通道控制与按 SIM 分流）、副 Wi-Fi 连接管理、个人热点与共享管理、通道速率监控及无线调试辅助。不同功能对设备与 ROM 的支持情况有所差异。
+- [GText](https://pan.baidu.com/s/17HSzM4MIU4MllSSXT3_eUA?pwd=6666)：文字替换模块，用于调整应用界面的文案和显示效果。替换发生在本机，界面上的替换文字不代表服务器记录、商品价格等实际业务数据发生变化。可替换的范围取决于页面使用的文字渲染方式。
 - [不用内置浏览器打开](https://pan.baidu.com/s/1e010zUTU9__CVWUwcL2k0g?pwd=6666)：点击和复制链接可选择系统浏览器打开或直达跳转目标应用，支持规则导入和自定义规则
 - [Zen](https://pan.baidu.com/s/1au4u9z2lXL-wYhjC-IOgvQ?pwd=6666)：面向 红果免费短剧 / 红果免费漫剧 / PicACG / 抖音 / 小红书 的 体验增强模块（libxposed API 102）。
 - [ChatGPT 流光背景](https://pan.baidu.com/s/1NqcP1ssSa0dkxn1R2mFd4A?pwd=6666)：为 ChatGPT Android 添加循环流光彩色背景、控件及菜单磨砂、上下滚动边缘磨砂，并提供可选键盘黑色遮罩兼容。
