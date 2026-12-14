@@ -32,6 +32,7 @@
 <details>
 <summary>📱 <strong>Android</strong></summary>
 
+- [追客](https://pan.baidu.com/s/1es_lxQCGObqyYJewqqAAXw?pwd=6666)：实时公交到站追踪应用，它把「下一班还有几分钟」放在第一屏，围绕公交、线路、站点和换乘路线组织信息，没有开屏广告，也没有信息流。应用基于 Material Design 3 Expressive 设计，采用 MAD 分层架构 + Kotlin Multiplatform：业务页面、状态和 UI 在 commonMain，能力经接口注入。Trackr 不内置、不提供任何实时公交数据源：使用前需要在「我的 → 数据源」中导入本地声明式 JSON 规则（见 本地 JSON 规则规范），或接入你自己部署的、实现了 Trackr 数据源协议 的服务。
 - [KuroCat](https://pan.baidu.com/s/12n4KHIMARFK9lSCYOTxnnA?pwd=6666)：免费开源的跨平台 2D/3D 桌面虚拟宠物与 AI 编程伴侣，采用 Rust + Tauri v2 构建。支持透明置顶桌宠、键盘动作同步、社区角色皮肤及饰品导入，还能通过 MCP 和 AI 编程代理连接，实时展示任务进度与交互状态。
 - [HaloTV 手机助手](https://pan.baidu.com/s/1IMVWmL8Q7RtavYRtNoIWXg?pwd=6666)：HaloTV 配套的 Android 手机端管理工具，通过家庭局域网连接 Android TV 设备，可在手机上完成电视桌面的安装、调试、状态检查及个性化管理，无需一直使用电视遥控器或电脑操作。
 - [肉呆去广告](https://pan.baidu.com/s/1viqjjHPSksyDNya3WNNAnw?pwd=6666)：关掉安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
