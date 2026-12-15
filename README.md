@@ -650,6 +650,7 @@
   - Canray：Magisk 的 实验性/前沿版本，优先加入新功能和修复，适合测试新特性。
   - Alpha：Magisk 的 增强分支，侧重 兼容性、Root 隐藏和 Zygisk 等高级功能。
 - [KernelSU](https://pan.baidu.com/s/1OaIL-zZkHYT2x9-N8Kf7Sw?pwd=6666) [夸克](https://pan.quark.cn/s/d8c8e72f6b82?pwd=ug1c) [迅雷](https://pan.xunlei.com/s/VOzSI1XiiGP3pHAXU-omc39MA1?pwd=rgqy#)：以下介绍由GPT生成
+  - XECKernel Ultra： KernelSU 的独立维护分支：内核级 su、模块系统、App Profile、内置 TEE 引擎、SUSFS，以及一个用 Jetpack Compose / Miuix 写的、把设备健康状态摆出来而不是藏起来的管理器。
   - SukiSU Nova：（原 SukiSU Ultra）基于 KernelSU 演进的 Android 内核级 Root 方案，集成 NyaZygisk、KPM、SUSFS、Root 权限管理及内核扩展功能。
   - BakaSU：（原 ReSukiSU）KernelSU 下游项目，由 SukiSU Nova（原名：SukiSU Ultra） 分支而来，拥有更好的稳定性。
   - FinaSU：基于 KernelSU 深度扩展的内核级 Root 方案，集成 FolkZygisk、SUSFS、NoMount 和 Sui 等功能，提供一体化 Root 管理、模块注入与隐藏能力。（推荐 GKI 内核（5.10+）；4.14+ 受支持，但需要自行编译内核；通过 LKM（可加载的 kernelsu.ko）、修补 boot 镜像或 AnyKernel3 包进行安装）
