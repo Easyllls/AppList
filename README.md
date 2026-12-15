@@ -1187,7 +1187,9 @@
   - 抖音大师
   - 抖音插件
   - DYImmModule
-- [启动遮罩进化](https://pan.baidu.com/s/1TorzPsitPcmxyo0NNWe-EA?pwd=6666)：为 安卓12+ Splash Screen 添加自定义选项，你可以理解为自定义应用的启动图
+- [启动遮罩进化](https://pan.baidu.com/s/1TorzPsitPcmxyo0NNWe-EA?pwd=6666)
+  - 启动遮罩进化 Compose 版：该版本由 YuKong A 基于原版修改，主要适配Hyperos4和ColorOS
+  - 启动遮罩进化：为 安卓12+ Splash Screen 添加自定义选项，你可以理解为自定义应用的启动图
 - [自定义 WebView](https://pan.baidu.com/s/1mlpYITsy5_F12L9DviNBYw?pwd=6666)
   - AnyWebView：它尝试检测所有系统WebView并将它们添加到开发人员选项->WebView实现列表中。
   - WebViewDebugHook
