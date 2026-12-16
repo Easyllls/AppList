@@ -1097,15 +1097,19 @@
   - ShortX：各种自动任务
   - EdgeX：支持了大部分Xposed Edge功能
 - [蚂蚁森林](https://pan.baidu.com/s/1LDiIPGr7yEhCfafRtZ3BVw?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOztC2pmvT1xNRekArwVR_0FA1?pwd=44en#) [夸克](https://pan.quark.cn/s/ecd7eb67661e?pwd=FTL5)
+  - 芝麻粒-Y：基于芝麻粒生态深度整合的支付宝 Xposed 自动化模块，支持蚂蚁森林、庄园、海洋、农场、运动、会员及多账号自动切换等丰富任务。
+  - VoltX-Next：基于 Sesame-Lovesky 开发的支付宝 Xposed 自动任务模块，重点优化接口级限流、风控冷却、自动验证与任务恢复机制。
+  - 芝麻粒-Lovesky：基于 Sesame-M / Sesame-GR 开发的支付宝自动任务 Xposed 模块，采用 Miuix UI，支持蚂蚁森林等多种自动化任务。
+  - 芝麻粒-F：融合 Sesame-M、Xu 与 Sesame-GR 功能的独立包名支付宝 Xposed 模块，支持多账号管理、蚂蚁森林、蚂蚁庄园及好友管理等自动任务。
   - Sure-Xu：芝麻粒生态的免 root 自动化模块，未来拟态纯白 UI / Compose + Miuix / 一个 App 管住全部任务
   - 芝麻粒-M：芝麻粒系列分支版本，基于 libxposed API102，界面使用 Jetpack Compose + Miuix 重写。
   - 芝麻粒-AG：仅支持安卓16，lsp api101
-  - 芝麻粒-TK-Alpha
-  - 芝麻粒-GR
+  - 芝麻粒-GR：基于懒真人 Sesame-TK 分支重构的支付宝 Xposed 自动化模块，采用模块化架构，支持蚂蚁森林、庄园、海洋、农场及多账号管理，并扩展钉钉公益树浇水、群聊贴贴等自动化功能
   - 女神逆天版
-  - XRadiant
+  - XRadiant：需要注册账号
   - 芝麻粒
   - 芝麻粒-LazyImmortal
+  - 芝麻粒-TK-Alpha
   - 芝麻粒-TK
   - 芝麻粒-TK-LazyImmortal
   - 蚂蚁森林辅助
