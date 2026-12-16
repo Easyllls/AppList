@@ -1097,10 +1097,10 @@
   - ShortX：各种自动任务
   - EdgeX：支持了大部分Xposed Edge功能
 - [蚂蚁森林](https://pan.baidu.com/s/1LDiIPGr7yEhCfafRtZ3BVw?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOztC2pmvT1xNRekArwVR_0FA1?pwd=44en#) [夸克](https://pan.quark.cn/s/ecd7eb67661e?pwd=FTL5)
-  - 芝麻粒-Y：基于芝麻粒生态深度整合的支付宝 Xposed 自动化模块，支持蚂蚁森林、庄园、海洋、农场、运动、会员及多账号自动切换等丰富任务。
-  - VoltX-Next：基于 Sesame-Lovesky 开发的支付宝 Xposed 自动任务模块，重点优化接口级限流、风控冷却、自动验证与任务恢复机制。
-  - 芝麻粒-Lovesky：基于 Sesame-M / Sesame-GR 开发的支付宝自动任务 Xposed 模块，采用 Miuix UI，支持蚂蚁森林等多种自动化任务。
-  - 芝麻粒-F：融合 Sesame-M、Xu 与 Sesame-GR 功能的独立包名支付宝 Xposed 模块，支持多账号管理、蚂蚁森林、蚂蚁庄园及好友管理等自动任务。
+  - 芝麻粒-Y：基于 Sesame-GR、Sesame-TK 及 XQuickEnergy 等项目整合开发的支付宝自动化模块，支持蚂蚁森林、庄园、海洋、农场、新村、运动、会员、金豆夺宝等丰富任务，并提供多账号自动切换、自动滑块拼图验证及自定义 AI 答题功能。
+  - VoltX-Next：基于 Sesame-Lovesky 衍生开发的支付宝自动化模块，支持蚂蚁森林、庄园、新村、农场、海洋等任务，重点强化接口级限流、风控冷却、自动验证及异常恢复机制，降低无效请求并提升任务运行稳定性。
+  - 芝麻粒-Lovesky：基于 Sesame-M 和 Sesame-GR 开发的支付宝自动化模块，支持蚂蚁森林、庄园、海洋、农场、新村、运动及会员等任务自动化，采用 Miuix UI，并提供好友管理、自动加好友及多账号管理功能。
+  - 芝麻粒-F：融合 Sesame-M、Xu 和 Sesame-GR 等项目功能的独立包名支付宝自动化模块，支持森林、庄园、农场、海洋、运动、会员等多种任务自动化，并提供自动切号、滑块拼图验证、好友管理及 AI 答题等功能。
   - Sure-Xu：芝麻粒生态的免 root 自动化模块，未来拟态纯白 UI / Compose + Miuix / 一个 App 管住全部任务
   - 芝麻粒-M：芝麻粒系列分支版本，基于 libxposed API102，界面使用 Jetpack Compose + Miuix 重写。
   - 芝麻粒-AG：仅支持安卓16，lsp api101
