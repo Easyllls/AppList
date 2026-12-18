@@ -1663,6 +1663,7 @@
   - 刷机匣：GeekFlashTool 是一款免费的图形化综合刷机工具，侧重于深度刷机功能
   - 柚坛工具箱：Android、OpenHarmony 玩机用户、ROM 开发者和刷机爱好者的一站式搞机工具箱，集成了 ADB、Fastboot、刷机、Root、应用管理、分区管理、投屏等大量功能，
 - [下载工具](https://pan.baidu.com/s/1uwkePgEAIIWvGGYEYuGo7A?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzB1GHvoeFydZJOPvAr7kVFA1?pwd=y5w9#) [夸克](https://pan.quark.cn/s/dea640ec514e?pwd=L7vD)：各种下载工具合集
+  - Hydra Download Manager（HDM） ：开源、高性能的网络文件下载与加速工具。它能够将下载任务动态拆分到多个并行连接和独立镜像源中，并持续动态调整任务分配，以最大限度提高下载速度，避免因个别慢速连接而导致整体下载停滞。支持通过插件扩展视频和 BT 种子下载功能。
   - Prism：免费开源的 IDM 替代工具，支持 Windows、macOS 和 Linux，提供最高 32 线程下载、浏览器集成、视频与 MP3 下载、BT 种子下载，以及崩溃后安全恢复下载功能。
   - Mister Download Manager (MDM)：用纯 Rust 从零开发的开源下载管理器，定位类似 Internet Download Manager（IDM），支持多线程下载、断点续传、浏览器接管、视频下载、BT磁力下载、及AI MCP集成等。
   - FluxDown：Rust 驱动的多协议下载管理器，支持 HTTP/FTP/BitTorrent 磁力链接及 HLS/DASH 流媒体，智能多线程加速与浏览器无缝集成。精美界面，极致性能，永久免费，零广告。
