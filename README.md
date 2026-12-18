@@ -132,6 +132,7 @@
   - 是你的益达：基于规则的视频播放器
   - 纯纯看番：使用 Compose 开发的 Android 看番软件，支持多番剧源
 - [音乐播放器](https://pan.baidu.com/s/1__Kw4CupE5uEGIv-fiiu5Q?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzus3bF4mQzlkk3EiqurdqUA1?pwd=hgjx#) [夸克](https://pan.quark.cn/s/4ce12125dd13?pwd=77FV)
+  - QPlayer：基于 Compose Multiplatform 和 Miuix 构建，支持 Android、Windows、macOS、Linux，提供本地音乐管理、播放队列、在线音源插件扩展、逐字歌词高亮、歌词翻译与罗马音、动态主题、桌面歌词及系统媒体控制等功能；不内置在线音源，通过插件扩展搜索、歌单和账号功能。
   - MD3Music：基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。支持手机/平板、Windows 桌面、车机与 Android TV，提供 MD3 与 Apple Music 风格播放页、逐字歌词和多种音频输出能力。
   - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
   - Melodia：参考 Spotify 界面设计的开源第三方音乐播放器，采用 Kotlin Multiplatform 架构，支持 Android 和 Windows，支持网易云音乐、酷狗音乐
