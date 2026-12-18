@@ -132,6 +132,7 @@
   - 是你的益达：基于规则的视频播放器
   - 纯纯看番：使用 Compose 开发的 Android 看番软件，支持多番剧源
 - [音乐播放器](https://pan.baidu.com/s/1__Kw4CupE5uEGIv-fiiu5Q?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzus3bF4mQzlkk3EiqurdqUA1?pwd=hgjx#) [夸克](https://pan.quark.cn/s/4ce12125dd13?pwd=77FV)
+  - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
   - Melodia：参考 Spotify 界面设计的开源第三方音乐播放器，采用 Kotlin Multiplatform 架构，支持 Android 和 Windows，支持网易云音乐、酷狗音乐
   - AnhePlayer：可以播放手机里的音乐、导入洛雪歌单、浏览免登录的排行榜，也能通过网易云推荐、酷狗专区或在线电台发现音乐。
   - 像素播放器：基于 Jetpack Compose 构建，并采用 Material 3 Expressive 设计规范的音乐播放器。可将多个音乐来源整合到同一个应用中。你可以播放设备本地存储的音乐、在线播放网络串流，还可以利用 AI 创建智能播放列表。
@@ -1743,6 +1744,7 @@
 - [AppDataCleaner](https://pan.baidu.com/s/10ROWVgwkzvwPSUW64vjzjQ?pwd=6666)：appdata 文件夹清理工具
 - [RunCat](https://pan.baidu.com/s/1_TsfYHsO5LdbfAVscKhbQA?pwd=6666)：在您的任务栏上显示一个跟随CPU负载奔跑的小猫
 - [音乐播放器](https://pan.baidu.com/s/1BMeRmGMVdgTHQtZjwQCDNA?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-hXgC4LjxusgpzVQO1G1x-A1?pwd=fwnx#) [夸克](https://pan.quark.cn/s/b12a9f30e9b4?pwd=FYbu)
+  - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
   - Melodia：参考 Spotify 界面设计的开源第三方音乐播放器，采用 Kotlin Multiplatform 架构，支持 Android 和 Windows，支持网易云音乐、酷狗音乐
   - AnhePlayer：音乐播放器：管理本地曲库、导入洛雪歌单、切换音源，也可以探索在线电台
   - MoeKoe Music：基于 Electron + Vue 3 开发的开源酷狗音乐第三方客户端，支持 Windows、macOS、Linux 和 Web，具备高品质音乐播放、歌词显示、每日推荐、账号登录、主题切换及插件扩展等功能，主打简洁美观、无社交干扰的跨平台听歌体验。
