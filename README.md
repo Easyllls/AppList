@@ -1607,7 +1607,8 @@
   - AVBox（Audio Video Box）：基于 TVBoxOS、参考 FongMi/TV 开发的安卓影音播放器，核心特点是保留 TVBox 的影视源聚合与播放能力，并使用 Jetpack Compose 重写界面。它本身不内置影视资源，需要用户自行配置数据源。
   - Win-Box：一款纯Vibe coding的Windows版TVbox
   - TVBox Desktop：纯白极简的 Windows 影视聚合客户端。吃安卓 TVBox 的配置订阅格式，用桌面端更好用的交互方式呈现。
-- [桌面收纳工具](https://pan.baidu.com/s/1gN_OnuKkaMgsmhnRAzTAMg?pwd=6666)
+- [桌面整理工具](https://pan.baidu.com/s/1gN_OnuKkaMgsmhnRAzTAMg?pwd=6666)
+  - PecoFence：免费开源的 Windows 桌面整理工具，可替代 Stardock Fences，兼容 Windows 11 和 Windows 10。支持半透明玻璃效果分区、动态文件夹、标签页、Peek 快速预览等功能。还能让 AI 助手通过内置 CLI，直接调整布局、外观和自动整理规则。采用 Rust 开发，静置时仅占用数 MB 内存
   - WitchDrawer：基于原生 WPF 构建的轻量级 Windows 桌面文件收纳工具。专为桌面美化和日常文件收纳设计：将常用文件拖入桌面小收纳盒，快速打开，让临时工作资料井然有序。
 - [NexBox](https://pan.baidu.com/s/1V95H4K_kcv8McAZHsFnv3g?pwd=6666)：专为现代玩家打造的游戏工具箱，集成了硬件监控、系统优化、游戏辅助等多种实用功能，帮助你获得更流畅的游戏体验。。 其核心功能有：硬件监控 系统优化 辅助准心 监控悬浮框 显示器滤镜 DLSS模型修改 第三方工具
 - [Mocreak](https://pan.baidu.com/s/1TBCoUIg9gqYgwE6Agq5NLA?pwd=6666)：一键自动化下载、安装、部署正版 Windows 和 Office 的办公增强工具。该工具完全免费、无广告、绿色、无毒、简约、高效、安全。
