@@ -132,6 +132,7 @@
   - 是你的益达：基于规则的视频播放器
   - 纯纯看番：使用 Compose 开发的 Android 看番软件，支持多番剧源
 - [音乐播放器](https://pan.baidu.com/s/1__Kw4CupE5uEGIv-fiiu5Q?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzus3bF4mQzlkk3EiqurdqUA1?pwd=hgjx#) [夸克](https://pan.quark.cn/s/4ce12125dd13?pwd=77FV)
+  - NonsPlayer：基于 Rust、Tauri 2 和 React 构建的轻量级跨平台开源音乐播放器，支持多平台音乐源、本地音乐管理及插件扩展，兼顾流媒体播放与本地曲库管理。
   - QPlayer：基于 Compose Multiplatform 和 Miuix 构建，支持 Android、Windows、macOS、Linux，提供本地音乐管理、播放队列、在线音源插件扩展、逐字歌词高亮、歌词翻译与罗马音、动态主题、桌面歌词及系统媒体控制等功能；不内置在线音源，通过插件扩展搜索、歌单和账号功能。
   - MD3Music：基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。支持手机/平板、Windows 桌面、车机与 Android TV，提供 MD3 与 Apple Music 风格播放页、逐字歌词和多种音频输出能力。
   - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
@@ -1749,6 +1750,7 @@
 - [AppDataCleaner](https://pan.baidu.com/s/10ROWVgwkzvwPSUW64vjzjQ?pwd=6666)：appdata 文件夹清理工具
 - [RunCat](https://pan.baidu.com/s/1_TsfYHsO5LdbfAVscKhbQA?pwd=6666)：在您的任务栏上显示一个跟随CPU负载奔跑的小猫
 - [音乐播放器](https://pan.baidu.com/s/1BMeRmGMVdgTHQtZjwQCDNA?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-hXgC4LjxusgpzVQO1G1x-A1?pwd=fwnx#) [夸克](https://pan.quark.cn/s/b12a9f30e9b4?pwd=FYbu)
+  - NonsPlayer：基于 Rust、Tauri 2 和 React 构建的轻量级跨平台开源音乐播放器，支持多平台音乐源、本地音乐管理及插件扩展，兼顾流媒体播放与本地曲库管理。
   - QPlayer：基于 Compose Multiplatform 和 Miuix 构建，支持 Android、Windows、macOS、Linux，提供本地音乐管理、播放队列、在线音源插件扩展、逐字歌词高亮、歌词翻译与罗马音、动态主题、桌面歌词及系统媒体控制等功能；不内置在线音源，通过插件扩展搜索、歌单和账号功能。
   - MoeKoeMusic：简洁高颜值的酷狗第三方客户端，提供酷狗账号登录、音乐播放、歌词显示、每日推荐、主题切换、个性化布局及插件扩展等功能。
   - MD3Music：基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。支持手机/平板、Windows 桌面、车机与 Android TV，提供 MD3 与 Apple Music 风格播放页、逐字歌词和多种音频输出能力。
