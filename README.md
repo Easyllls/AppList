@@ -1740,7 +1740,8 @@
   - RevokeMsgPatcher：消息防撤回，多开
   - WechatDataBackup：聊天记录备份，分析
   - Clean My PC Wechat：自动删除微信缓存数据
-- [局域网文件传输](https://pan.baidu.com/s/14YOdEhiQf_8-lc23mDxVvg?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzvYHcexyfW02Ye0RxuvmBFA1?pwd=hir2#) [夸克](https://pan.quark.cn/s/f1cfdaf7f281?pwd=1Q6a)
+- [局域网文件传输](https://pan.baidu.com/s/1ABtXIz9YE9ZYx_wFv7gPeg?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzvYHcexyfW02Ye0RxuvmBFA1?pwd=hir2#) [夸克](https://pan.quark.cn/s/f1cfdaf7f281?pwd=1Q6a)
+  - nekodrop：用设备自带的无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网；同时打通OPPO 互传、小米互传、Quick Share、华为分享、LocalSend 与跨生态规则中继。
   - Transok：一个高效的局域网文件共享工具
   - LocalSend：无需互联网，与附近设备共享文件
   - LANDrop：跨平台局域网文件传输工具
