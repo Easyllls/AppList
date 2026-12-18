@@ -386,6 +386,7 @@
   - Install with Options：使用 Shizuku 在设备上安装 APK 的简单应用（带高级选项）
   - InstallerX
 - [小说与文档阅读器](https://pan.baidu.com/s/1xF6NE5SP1xnUBolFW9Pd1Q?pwd=6666) [夸克](https://pan.quark.cn/s/c22a16ebb660?pwd=DPeK)
+  - Paperwren：基于 Tauri 2 构建的轻量级文档查看器，支持 Android、Windows 可快速打开 PDF、Office、电子书、漫画及多种常见文件格式，同时集成 PDF 编辑、批注、签名、扫描和页面管理等功能。
   - ReadAny：一款 AI 驱动的电子书阅读器，支持智能对话、语义搜索、标注笔记与知识管理。
   - Anx Reader：开源、跨平台的电子书阅读器，集成了阅读同步、笔记、AI 辅助翻译与思维导图等智能功能
   - 阅读MD3：Legado with MD3 基于开源项目 阅读 (Legado) 开发的 Material Design 3 风格重构版本。
@@ -1911,6 +1912,7 @@
 - [BiliNote](https://pan.baidu.com/s/1djQmza2RNqLisDewF3B36w?pwd=6666)：AI 视频笔记生成工具 让 AI 为你的视频做笔记
 - [No!! MeiryoUI](https://pan.baidu.com/s/1W_ysiEuj1dWT4FU40t7z3g?pwd=6666)：用于 Windows 8.1/10/11 系统的字体设置工具
 - [小说与文档](https://pan.baidu.com/s/198yF8RnnCXqYCaRsm6Bx2A?pwd=6666)
+  - Paperwren：基于 Tauri 2 构建的轻量级文档查看器，支持 Android、Windows 可快速打开 PDF、Office、电子书、漫画及多种常见文件格式，同时集成 PDF 编辑、批注、签名、扫描和页面管理等功能。
   - 彩读｜ColorTxt：一款会给内容上色的本地 TXT 小说阅读器，带给你不一样的阅读体验！（也支持打开常见的电子书格式，如 .epub）。还有章节识别、简繁互转、划线标注、记笔记、词典、翻译、多角色语音朗读、AI 阅读助手、书源找书等功能。
   - ReadAny：一款 AI 驱动的电子书阅读器，支持智能对话、语义搜索、标注笔记与知识管理。
   - Calibre：功能强大且易于使用的电子书管理器
