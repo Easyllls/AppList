@@ -1896,7 +1896,8 @@
   - Easytv：一款轻量级IPTV播放器
 - [BiliNote](https://pan.baidu.com/s/1djQmza2RNqLisDewF3B36w?pwd=6666)：AI 视频笔记生成工具 让 AI 为你的视频做笔记
 - [No!! MeiryoUI](https://pan.baidu.com/s/1W_ysiEuj1dWT4FU40t7z3g?pwd=6666)：用于 Windows 8.1/10/11 系统的字体设置工具
-- [小说与文档](https://pan.baidu.com/s/1ETPPahRS0QfzDNFjaJDAkQ?pwd=6666)
+- [小说与文档](https://pan.baidu.com/s/198yF8RnnCXqYCaRsm6Bx2A?pwd=6666)
+  - 彩读｜ColorTxt：一款会给内容上色的本地 TXT 小说阅读器，带给你不一样的阅读体验！（也支持打开常见的电子书格式，如 .epub）。还有章节识别、简繁互转、划线标注、记笔记、词典、翻译、多角色语音朗读、AI 阅读助手、书源找书等功能。
   - ReadAny：一款 AI 驱动的电子书阅读器，支持智能对话、语义搜索、标注笔记与知识管理。
   - Calibre：功能强大且易于使用的电子书管理器
   - Readest：EPUB 和 PDF 电子书阅读器，专为深度沉浸式阅读而打造。
