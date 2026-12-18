@@ -1498,6 +1498,8 @@
 <details>
 <summary>📺 <strong>Android TV</strong></summary>
 
+- [音乐播放器](https://pan.baidu.com/s/1AWL9-_rH5TrgaxwHZpR2PA?pwd=6666)
+  - MD3Music：基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。支持手机/平板、Windows 桌面、车机与 Android TV，提供 MD3 与 Apple Music 风格播放页、逐字歌词和多种音频输出能力。
 - [红果短剧（第三方）](https://pan.baidu.com/s/1CRODmdFwwE6S2-MnM-XtaQ?pwd=6666)
   - 红果短剧：Android TV、电视盒子及桌面平台的红果短剧客户端，提供遥控器适配、短剧浏览、账号同步、多播放引擎
   - 短剧之家：多平台短剧聚合播放应用，内置红果短剧源，支持在线播放、自动连播、弹幕及离线缓存等功能。支持多设备使用，提供 WebDAV 播放记录同步，实现手机、电脑和电视无缝切换
