@@ -1893,6 +1893,7 @@
 - [ZyperWin++](https://pan.baidu.com/s/1Nen_bZNzFcQhfAjBJk1yrQ?pwd=6666)：轻便的Windows优化工具
 - [Winhance](https://pan.baidu.com/s/12BaWKEZjd6ug8_iDjDVb0w?pwd=6666)：PowerShell GUI 应用程序，旨在优化和自定义您的 Windows 体验。
 - [剪切板](https://pan.baidu.com/s/1uCF42LsXlhXiUNPDvgbIEQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-j-rH8-NOzJySwa8e_4hCMA1?pwd=k258#) [夸克](https://pan.quark.cn/s/f355c49cb0f7?pwd=S3W6)
+  - vPaste：可视化剪贴板管理器。把复制过的文本、图片、链接、颜色与文件保存在清晰的卡片里，随时搜索、预览、再次粘贴。历史记录留在你的设备上。
   - EcoPaste
   - QuickClipboard
   - Ditto
