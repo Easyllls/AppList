@@ -1802,6 +1802,7 @@
   - BrowserOS：基于 Chromium 的开源 AI 浏览器，在本地原生运行 AI Agent
   - chrome installer：Chrome浏览器离线安装包
 - [Ai与Agent](https://pan.baidu.com/s/11TZc-ftKdezzzQCdQlqCdQ?pwd=6666)
+  - DSH Go：基于 DeepSeek Harness 的开源 Android AI Agent 客户端，支持免 Root 本机运行 Linux 与 DSH、SSH 远程控制电脑、AI 编程与工具调用、手机屏幕识别及自动操作，并提供插件扩展、对话分享和桌宠互动等功能。
   - Everywhere：桌面交互式 AI 助手 支持多模型调用并能直接理解屏幕上的内容
   - ClawX：OpenClaw AI 智能体的桌面客户端
   - Chatbox：一个 AI 模型桌面客户端，支持 ChatGPT、Claude、Google Gemini、Ollama 等主流模型
