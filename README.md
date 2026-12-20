@@ -54,7 +54,6 @@
 - [LuCI Mobile](https://pan.baidu.com/s/1hvUH5QmH-FZaCqr9MDCePw?pwd=6666) [夸克](https://pan.quark.cn/s/d7d30fc6fa70?pwd=rXL3)：远程管理你的 OpenWrt 路由器。监控客户端、网络接口和运行状态
 - [Torrent Search](https://pan.baidu.com/s/1XBGto84g5_VkIJ9-TGyzrA?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP--yS0aMQ_1GARObUPQQOVWA1?pwd=khwb#) [夸克](https://pan.quark.cn/s/3f0c94487e56?pwd=1Ei9)：一款可跨多个资源提供商搜索种子的 Android 应用，速度快、信息详细，并提供丰富的操作功能。
 - [各种第三方客户端](https://pan.baidu.com/s/1_XH2nwKMuLisoZmZe7d9Cw?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzpRjtftNeEsDVIDr0_PGHaA1?pwd=qxuh#) [夸克](https://pan.quark.cn/s/eb041b3e0dba?pwd=X8dC)
-  - 红果 Android Cast（红果短剧 Hongguo Drama）：红果短剧多端第三方客户端
   - MyGoolApk：一款独立开发的第三方酷安客户端。页面结构、交互和API以官方酷安iOS 16.7.4为基准。
   - ApexDrama：第三方红果短剧客户端，免登录、匿名设备直连，无需账号即可看全站。免广告、免费使用，支持真人剧、AI漫剧、AI短剧等多种短剧。支持Windows和安卓双端播放、观看数据与多设备同步
   - 红果独立版：红果短剧安卓客户端，集成红果账号登录，本地播放记录，本地收藏，支持倍速、自动连播，还原官方客户端播放方式
@@ -1505,7 +1504,6 @@
 - [音乐播放器](https://pan.baidu.com/s/1AWL9-_rH5TrgaxwHZpR2PA?pwd=6666)
   - MD3Music：基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。支持手机/平板、Windows 桌面、车机与 Android TV，提供 MD3 与 Apple Music 风格播放页、逐字歌词和多种音频输出能力。
 - [红果短剧（第三方）](https://pan.baidu.com/s/1CRODmdFwwE6S2-MnM-XtaQ?pwd=6666)
-  - 红果 Android Cast（红果短剧 Hongguo Drama）：红果短剧多端第三方客户端
   - 红果短剧：Android TV、电视盒子及桌面平台的红果短剧客户端，提供遥控器适配、短剧浏览、账号同步、多播放引擎
   - 短剧之家：多平台短剧聚合播放应用，内置红果短剧源，支持在线播放、自动连播、弹幕及离线缓存等功能。支持多设备使用，提供 WebDAV 播放记录同步，实现手机、电脑和电视无缝切换
   - hongguoTV：非官方红果短剧电视客户端。Kotlin 原生 APK，安装后联网使用，仅提供 APK 安装包。
