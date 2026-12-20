@@ -182,6 +182,7 @@
   - Package Manager：功能强大的应用程序，用于管理系统和用户应用，同时支持安装各种安装包
   - LibChecker：查看并分析 App 使用的第三方库的应用。
   - Blocker：安卓应用组件管理
+    - Blocker 扩展包：Xposed模块，控制 SDK 初始化
 - [Shizuku及其工具集](https://pan.baidu.com/s/11GpcRDfzVe0Wnu-qBN44hw?pwd=6666)
   - Shevery：采用 Jetpack Compose 和 Material 3 构建的现代化 Shizuku 深度修改的 Android 系统权限管理工具。 它保留了 Shizuku 的 Binder 特权服务机制，同时增加了 Device Owner、Dhizuku 兼容、ADB 模块管理、AI Shell、自动化和安全防护等功能。
   - Canta：借助 Shizuku，让你无需 Root 即可卸载预装应用或用户安装的应用。它集成了 [Universal Debloat List（通用精简列表）为你提供相对安全的卸载建议。
