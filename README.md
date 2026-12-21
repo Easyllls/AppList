@@ -1502,6 +1502,7 @@
 <details>
 <summary>📺 <strong>Android TV</strong></summary>
 
+- [映湾投屏](https://pan.baidu.com/s/1x7U5L7sFRM-0pr5yFkRb3g?pwd=6666)：适用于 Android TV、车载屏幕和平板电脑的 AirPlay 与 DLNA 接收端
 - [音乐播放器](https://pan.baidu.com/s/1AWL9-_rH5TrgaxwHZpR2PA?pwd=6666)
   - MD3Music：基于酷狗音乐 API 的 Flutter 音乐播放器，内置嵌入式 Rust API 服务器，无需外部服务器即可使用。支持手机/平板、Windows 桌面、车机与 Android TV，提供 MD3 与 Apple Music 风格播放页、逐字歌词和多种音频输出能力。
 - [红果短剧（第三方）](https://pan.baidu.com/s/1CRODmdFwwE6S2-MnM-XtaQ?pwd=6666)
@@ -1853,6 +1854,7 @@
 - [Hosts](https://pan.baidu.com/s/1viluA1C_ZklqU0SDhoUluA?pwd=6666)
   - SwitchHosts：管理、切换多个 hosts 方案的工具
 - [手机控制 投屏（ADB）](https://pan.baidu.com/s/16s0lnM_JqASOVv4mf42FZw?pwd=6666)
+  - 映湾投屏：适用于 Android TV、车载屏幕和平板电脑的 AirPlay 与 DLNA 接收端；PC版 也可以将电脑的整个屏幕或单个窗口投射到设备上
   - AYA：用于简化对安卓设备操作控制的桌面应用程序
   - 搞机工具箱：利用ADB (安卓调试桥）来控制手机的玩机工具
   - 开心电视助手：功能强大的 Android 设备远程管理与刷机工具
