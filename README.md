@@ -39,7 +39,6 @@
 - [肉呆去广告](https://pan.baidu.com/s/1viqjjHPSksyDNya3WNNAnw?pwd=6666)：关掉安卓手机系统里的广告、热搜、资讯推荐和营销推送。不 root，可还原，支持 AI 智能体一键执行。
 - [CleanYourTV Next](https://pan.baidu.com/s/1veVF37PN6ltbWkV_1CnYNw?pwd=6666)：Android TV 管理工具，通过局域网 ADB 连接电视或电视盒子，无需 Root、无需电脑，即可在手机上管理电视桌面、应用、文件及系统设置。
 - [FPS Meter](https://pan.baidu.com/s/1Si6V7dzYJa7vbCOzwo2s7w?pwd=6666)：一款高性能、轻量级的 Android FPS 帧率监控工具。提供实时帧率悬浮显示，为手游和性能测试提供简洁直观的监控体验。
-- [AirPlay Server](https://pan.baidu.com/s/17EAqBkTighAxgaMm8FIoAA?pwd=6666)：一款功能完善、免费且开源的 Android AirPlay 实现，可将 Android 设备变成兼容 AirPlay 的显示器和扬声器，基于 UxPlay 构建。它是首个面向 Android 和 Android TV 的开源 AirPlay 2 接收器，兼容 iOS/iPadOS、macOS 设备以及其他发送端实现。
 - [网盘链接解析](https://pan.baidu.com/s/17xVDSanLxLiWnK8KFqltWg?pwd=6666)：不建议解析百度网盘，一次就给我号封了
   - 星辰助手：面向 Android 的多网盘文件管理与分享链接解析工具，支持账号管理、文件浏览、链接解析、转存与下载任务管理。
   - 文析助手（AsterLink）：面向 Android 的免费网盘管理与文件传输应用，已接入 17 个网盘和 GitHub 文件源。
@@ -628,6 +627,7 @@
   - JustLive
   - Z直播
 - [投屏](https://pan.baidu.com/s/12PlW8cRDo6lJZB8cgJxuvA?pwd=6666)
+  - AirPlay Server：一款功能完善、免费且开源的 Android AirPlay 实现，可将 Android 设备变成兼容 AirPlay 的显示器和扬声器，基于 UxPlay 构建。它是首个面向 Android 和 Android TV 的开源 AirPlay 2 接收器，兼容 iOS/iPadOS、macOS 设备以及其他发送端实现。
   - BubbleUPnP：将所有媒体流式传输到您家中的各种设备。
   - Web Video Caster：将网络视频投射到电视上
 - [Updater](https://pan.baidu.com/s/1MskJBnFsILpuiku5m6D1Mg?pwd=6666)：获取小米设备的HyperOS/MIUI更新信息
