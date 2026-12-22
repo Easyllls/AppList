@@ -227,7 +227,7 @@
   - FCLiveTool：直播源预览+下载
   - M3U-一款现代化的 Android 流媒体播放器
   - IPTV Pro
-  - 极简TV
+  - 极简TV：一款轻量级，支持全平台及安卓电视大屏的IPTV播放器，3.0新增影视点播，直播与影视订阅统一管理，添加订阅后自动识别切换。频道与影视资源均来自用户自行添加的订阅源。
   - Televizo
 - [BetterCounter](https://pan.baidu.com/s/1QUASCbg4uWBLH-vuK-F2zw?pwd=6666)：简单易用的习惯追踪每日计数器
 - [Script Runner for Termux](https://pan.baidu.com/s/14qhnLP3hS6Jj2hd6oDfuJA?pwd=6666)：通过 Termux 管理、编写和执行脚本的安全 Android 桥接工具
@@ -1525,7 +1525,7 @@
   - OTT TV
   - TiviMate
   - 你的电视
-  - 极简TV
+  - 极简TV：一款轻量级，支持全平台及安卓电视大屏的IPTV播放器，3.0新增影视点播，直播与影视订阅统一管理，添加订阅后自动识别切换。频道与影视资源均来自用户自行添加的订阅源。
 - [直播](https://pan.baidu.com/s/17vfKF2MIGZrYkMgzoVr8-A?pwd=6666)
   - Simple Live：多平台聚合直播，支持抖音、斗鱼、虎牙、快手
   - 纯粹直播：支持多平台 + 自定义源
@@ -1915,7 +1915,7 @@
   - BandiView：Honeyview的继任者
 - [iptv](https://pan.baidu.com/s/1T4pI4guztmuMJblA_DdRTg?pwd=6666)
   - IPTVnator：IPTV 播放器 支持 m3u 和 m3u8 播放列表、收藏频道、电子节目单等更多特性
-  - Easytv：一款轻量级IPTV播放器
+  - 极简TV：一款轻量级，支持全平台及安卓电视大屏的IPTV播放器，3.0新增影视点播，直播与影视订阅统一管理，添加订阅后自动识别切换。频道与影视资源均来自用户自行添加的订阅源。
 - [BiliNote](https://pan.baidu.com/s/1djQmza2RNqLisDewF3B36w?pwd=6666)：AI 视频笔记生成工具 让 AI 为你的视频做笔记
 - [No!! MeiryoUI](https://pan.baidu.com/s/1W_ysiEuj1dWT4FU40t7z3g?pwd=6666)：用于 Windows 8.1/10/11 系统的字体设置工具
 - [小说与文档](https://pan.baidu.com/s/198yF8RnnCXqYCaRsm6Bx2A?pwd=6666)
