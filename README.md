@@ -607,7 +607,8 @@
   - 蓝云：第三方蓝奏云APP简约、实用、强大
   - 百度网盘三星定制版
   - 小白云盘：强大的云盘工具（目前支持阿里云盘）安卓TV、手机、平板、投影仪及PC
-- [TVBOX](https://pan.baidu.com/s/1OR1TuA7E2nGQMLm1N5jVfg?pwd=6666) [夸克](https://pan.quark.cn/s/4c4901f33cc4?pwd=kgpT) [迅雷](https://pan.xunlei.com/s/VOzAdI7ldZT7pZLoW8jqaSMfA1?pwd=8zc5#)
+- [TVBOX](https://pan.baidu.com/s/1oA-OBU2qwoz3gRFZcDMvvg?pwd=6666) [夸克](https://pan.quark.cn/s/4c4901f33cc4?pwd=kgpT) [迅雷](https://pan.xunlei.com/s/VOzAdI7ldZT7pZLoW8jqaSMfA1?pwd=8zc5#)
+  - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
   - AVBox（Audio Video Box）：基于 TVBoxOS、参考 FongMi/TV 开发的安卓影音播放器，核心特点是保留 TVBox 的影视源聚合与播放能力，并使用 Jetpack Compose 重写界面。它本身不内置影视资源，需要用户自行配置数据源。
   - WebHomeTV：是基于 FongMi / CatVod 生态二次开发的 Android 影音应用,保留原有点播、直播、Spider、解析、投屏、本地 HTTP 服务等能力,并重点增强了 WebHome 自定义首页、App Native SDK、管理页面、远程托管、WebHome 扩展、登录态学习/同步、网盘链接检测、站点健康排序、观影记录同步 和 Nostr/TMDB 推荐首页。
   - 默影视：基于WebHomeTV二次开发，调整了部分交互方式，支持Python和JavaScript源的TMDB海报。
@@ -1554,7 +1555,8 @@
 - [视频播放器](https://pan.baidu.com/s/1b3qjrq0OWnYNHZhOghBGKA?pwd=6666)
   - Animeko：支持云同步观看记录 (Bangumi)、多视频数据源、缓存、弹幕、以及更多功能，提供尽可能简单且舒适的追番体验
   - Ghosten Player：支持播放网盘与本地文件并自动生成海报墙的视频播放
-- [TVbox](https://pan.baidu.com/s/1_7_gD39SXqXpyJTD4LoRzg?pwd=6666) [夸克](https://pan.quark.cn/s/0edfe68d4fbc?pwd=LyzT) [迅雷](https://pan.xunlei.com/s/VOzAdNjUephyxok0av3iuqVpA1?pwd=zdez#)：tvbox通常需要自备订阅，否则就是个空壳
+- [TVbox](https://pan.baidu.com/s/1h7RJyAXvRnZ4eQtcr3o2MA?pwd=6666) [夸克](https://pan.quark.cn/s/0edfe68d4fbc?pwd=LyzT) [迅雷](https://pan.xunlei.com/s/VOzAdNjUephyxok0av3iuqVpA1?pwd=zdez#)：tvbox通常需要自备订阅，否则就是个空壳
+  - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
   - TVBox：一个面向 Android TV / 电视盒子的影视播放应用，使用 Kotlin、Jetpack Compose 和 Media3 ExoPlayer 构建。应用重点适配遥控器操作，支持影视分类、搜索、详情、m3u8 播放、观看历史、电视直播和 OTA 更新。
   - WebHomeTV：是基于 FongMi / CatVod 生态二次开发的 Android 影音应用,保留原有点播、直播、Spider、解析、投屏、本地 HTTP 服务等能力,并重点增强了 WebHome 自定义首页、App Native SDK、管理页面、远程托管、WebHome 扩展、登录态学习/同步、网盘链接检测、站点健康排序、观影记录同步 和 Nostr/TMDB 推荐首页。
   - 默影视：基于WebHomeTV二次开发，调整了部分交互方式，支持Python和JavaScript源的TMDB海报。
@@ -1606,7 +1608,8 @@
 - [Android DEX](https://pan.baidu.com/s/1IwCU8VnfQAZDJ7GR5HJvcQ?pwd=6666)：适用于所有安卓设备的通用三星 DeX 替代方案。支持在 Windows、Linux 和 macOS 上运行安卓应用，提供可调整大小的窗口、高级 FPS 游戏控制功能，以及高性能的无线 ADB 镜像投屏。
 - [图片编辑](https://pan.baidu.com/s/1mj1TvLPg5hI37NgszD6Bqg?pwd=6666)
   - PhotoCraft：开源的 Adobe Photoshop 纯净室重新实现版本，完全使用 Rust 语言重写
-- [TVBox](https://pan.baidu.com/s/1fbL4Z4P20VuLInb2RxwoMw?pwd=6666)：
+- [TVBox](https://pan.baidu.com/s/1VTtXEEyupgvsPpifm4kE7g?pwd=6666)：
+  - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
   - AVBox（Audio Video Box）：基于 TVBoxOS、参考 FongMi/TV 开发的安卓影音播放器，核心特点是保留 TVBox 的影视源聚合与播放能力，并使用 Jetpack Compose 重写界面。它本身不内置影视资源，需要用户自行配置数据源。
   - Win-Box：一款纯Vibe coding的Windows版TVbox
   - TVBox Desktop：纯白极简的 Windows 影视聚合客户端。吃安卓 TVBox 的配置订阅格式，用桌面端更好用的交互方式呈现。
@@ -1971,6 +1974,7 @@
 <details>
 <summary>🌸 <strong>Harmony OS</strong></summary>
 
+- [Marco Movie](https://pan.baidu.com/s/1RzX5LJSwnwhzVAAKFfqmyw?pwd=6666)：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
 - [视频播放器](https://pan.baidu.com/s/1DhWsskeWOYeBw6fLR6PcHg?pwd=6666)
   - Kazumi：基于自定义规则的跨平台番剧采集APP，支持弹幕、实时超分辨率等
   - NipaPlay：一个现代化的跨平台本地视频播放器，集成了弹幕显示、多格式字幕支持、多音频轨道切换，新番查看等功能，支持挂载Emby/Jellyfin媒体库。采用 Flutter +rust开发，提供统一的用户体验。
