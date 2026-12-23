@@ -1972,6 +1972,30 @@
 </details>
 
 <details>
+<summary>🍎 <strong>iOS</strong>iOS/iPadOS</summary>
+
+- [TVBox](https://pan.baidu.com/s/1wDPt09dZBghfJX340LznQg?pwd=6666)
+  - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
+
+</details>
+
+<details>
+<summary>🍎 <strong>Apple TV</strong></summary>
+
+- [TVBox](https://pan.baidu.com/s/1SWFoxPQ-UmA8nzMyWkrbOg?pwd=6666)
+  - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
+
+</details>
+
+<details>
+<summary>🍎 <strong>macOS</strong></summary>
+
+- [TVBox](https://pan.baidu.com/s/1hY4eSJ7bAlubkQQccQEoBA?pwd=6666)
+  - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
+
+</details>
+
+<details>
 <summary>🌸 <strong>Harmony OS</strong></summary>
 
 - [Marco Movie](https://pan.baidu.com/s/1RzX5LJSwnwhzVAAKFfqmyw?pwd=6666)：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
