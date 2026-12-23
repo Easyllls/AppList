@@ -1714,7 +1714,7 @@
 - [直播](https://pan.baidu.com/s/1FhP1q49YWUyNg4CU2HiOBQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-Zu_HuG-EAHHWxhmPTJ81bA1?pwd=ve8v#) [夸克](https://pan.quark.cn/s/80a5221fea52?pwd=JDDF)
   - DTV：多平台直播轻量化桌面客户端，支持抖音、虎牙、快手、哔哩哔哩
   - Simple Live：跨平台的聚合直播软件
-  - pure live
+  - 纯粹直播（Pure Live）：聚合多个第三方直播平台，并支持自定义直播源：Bilibili、虎牙直播（Huya）、斗鱼直播（Douyu）、快手（Kuaishou）、抖音（Douyin）、网易 CC 直播、Twitch、SOOP Live、自定义 M3U / M3U8 直播源
 - [翻译与OCR](https://pan.baidu.com/s/1Tz73wMxZ812oziSDWq3Cew?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-hl_KiAZ1Yp8A68TekauLIA1?pwd=t8fy#) [夸克](https://pan.quark.cn/s/2446cac57e1e?pwd=GHhJ)
   - ReaLingo：支持阿里云通义千问、OpenAI 和 Gemini 的开源桌面实时语音翻译工具，支持麦克风与系统声音输入、双语字幕、语音朗读及字幕导出。
   - eSearch：全能的屏幕工具，支持截图、OCR、翻译、搜索、贴图、录屏和 AI 图像处理等
@@ -1976,6 +1976,15 @@
 
 - [TVBox](https://pan.baidu.com/s/1wDPt09dZBghfJX340LznQg?pwd=6666)
   - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
+- [小说阅读器](https://pan.baidu.com/s/18ofq019AXJnMCr-kSwKiNw?pwd=6666)
+  - Anx Reader：开源、跨平台的电子书阅读器，集成了阅读同步、笔记、AI 辅助翻译与思维导图等智能功能
+- [下载工具](https://pan.baidu.com/s/1C20rjsMxOYp1lo4JWoODlg?pwd=6666)
+  - Gopeed：多协议的高速下载工具
+- [视频播放器](https://pan.baidu.com/s/1T6ilCwp08p5QTM8Cudmc9g?pwd=6666)
+  - Kazumi：基于自定义规则的跨平台番剧采集APP，支持弹幕、实时超分辨率等
+  - Cinetry：网络资源播放器，支持iptv、alist、openlist、webdav、cms、emby、jellyfin等自定义订阅
+- [直播](https://pan.baidu.com/s/1ytiA9u9RoHkWJK4icDnxlQ?pwd=6666)
+  - 纯粹直播（Pure Live）：聚合多个第三方直播平台，并支持自定义直播源：Bilibili、虎牙直播（Huya）、斗鱼直播（Douyu）、快手（Kuaishou）、抖音（Douyin）、网易 CC 直播、Twitch、SOOP Live、自定义 M3U / M3U8 直播源
 
 </details>
 
