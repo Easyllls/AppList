@@ -2000,6 +2000,7 @@
 <details>
 <summary>💻 <strong>macOS</strong></summary>
 
+- [极简TV](https://pan.baidu.com/s/15HBBuMHwNNoSJN5L-RtWSw?pwd=6666)：一款轻量级，支持全平台及安卓电视大屏的IPTV播放器，3.0新增影视点播，直播与影视订阅统一管理，添加订阅后自动识别切换。频道与影视资源均来自用户自行添加的订阅源。
 - [TVBox](https://pan.baidu.com/s/1hY4eSJ7bAlubkQQccQEoBA?pwd=6666)
   - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
 
