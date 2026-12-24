@@ -2000,6 +2000,11 @@
 <details>
 <summary>💻 <strong>macOS</strong></summary>
 
+- [音乐播放器](https://pan.baidu.com/s/1H8tZEyjeK0QFXkmkT7qccw?pwd=6666)
+  - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
+  - LX Music：落雪音乐助手一个免费开源的音乐播放器
+  - Listen 1：支持多平台音乐播放和搜索的移动音乐 App
+  - AnhePlayer：可以播放手机里的音乐、导入洛雪歌单、浏览免登录的排行榜，也能通过网易云推荐、酷狗专区或在线电台发现音乐。
 - [极简TV](https://pan.baidu.com/s/15HBBuMHwNNoSJN5L-RtWSw?pwd=6666)：一款轻量级，支持全平台及安卓电视大屏的IPTV播放器，3.0新增影视点播，直播与影视订阅统一管理，添加订阅后自动识别切换。频道与影视资源均来自用户自行添加的订阅源。
 - [TVBox](https://pan.baidu.com/s/1hY4eSJ7bAlubkQQccQEoBA?pwd=6666)
   - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
