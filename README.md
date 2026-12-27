@@ -1975,6 +1975,9 @@
 <details>
 <summary>📱 <strong>iOS/iPadOS</strong></summary>
 
+- [哔哩哔哩](https://pan.baidu.com/s/1q4BT8V_ODyDn9EH_BBLktw?pwd=6666)
+  - bilimiao：设计优雅功能完善的第三方哔哩哔哩客户端
+  - PiliPlus：使用Flutter开发的BiliBili第三方客户端
 - [TVBox](https://pan.baidu.com/s/1wDPt09dZBghfJX340LznQg?pwd=6666)
   - Marco Movie：多端自适应影视播放器，支持影视配置导入、直播播放、全局搜索、字幕与弹幕、播放手势、观看记录及 WebDAV / 局域网跨设备同步，不内置影视资源。支持TVBox订阅；支持 Android、Apple TV、鸿蒙 NEXT、iOS/iPadOS、Windows 和 macOS
 - [小说阅读器](https://pan.baidu.com/s/18ofq019AXJnMCr-kSwKiNw?pwd=6666)
