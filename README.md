@@ -2003,6 +2003,8 @@
 <details>
 <summary>💻 <strong>macOS</strong></summary>
 
+- [哔哩哔哩](https://pan.baidu.com/s/1XEtyEVfLMSH8TE7zPoWyGw?pwd=6666)
+  - PiliPlus：使用Flutter开发的BiliBili第三方客户端
 - [音乐播放器](https://pan.baidu.com/s/1H8tZEyjeK0QFXkmkT7qccw?pwd=6666)
   - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
   - LX Music：落雪音乐助手一个免费开源的音乐播放器
