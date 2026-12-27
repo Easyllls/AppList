@@ -100,6 +100,7 @@
   - 全局复制
   - Clipboard
 - [视频播放器](https://pan.baidu.com/s/1HVohGvJoB88U60hQju1JXw?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzAfkfenHxtG0IxS7bqVXKGA1?pwd=s3yw#) [夸克](https://pan.quark.cn/s/a0a20e3f695a?pwd=vrBR)
+  - 猫窝 Meow：基于 Vue 的跨平台开源影视播放器，支持 Android TV、手机、Windows、macOS、iOS、Web 和 NAS，集成 TVBox/CatVod/Fongmi 多源导入、弹幕、IPTV 直播、网盘片库、字幕、投屏、WebDAV 进度同步及 AI 助手。
   - UZN：自定义规则视频播放器
   - Animeko：支持云同步观看记录 (Bangumi)、多视频数据源、缓存、弹幕、以及更多功能，提供尽可能简单且舒适的追番体验
   - NekoVideo：基于 Kotlin 和 Jetpack Compose 开发的开源安卓本地视频播放器
