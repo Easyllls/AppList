@@ -1554,6 +1554,7 @@
   - 哔哩哔哩：尝试修复经典的 bilibili tv 1.6.6 版本
   - YyTv：虎牙
 - [视频播放器](https://pan.baidu.com/s/1b3qjrq0OWnYNHZhOghBGKA?pwd=6666)
+  - 猫窝 Meow：基于 Vue 的跨平台开源影视播放器，支持 Android TV、手机、Windows、macOS、iOS、Web 和 NAS，集成 TVBox/CatVod/Fongmi 多源导入、弹幕、IPTV 直播、网盘片库、字幕、投屏、WebDAV 进度同步及 AI 助手。
   - Animeko：支持云同步观看记录 (Bangumi)、多视频数据源、缓存、弹幕、以及更多功能，提供尽可能简单且舒适的追番体验
   - Ghosten Player：支持播放网盘与本地文件并自动生成海报墙的视频播放
 - [TVbox](https://pan.baidu.com/s/1h7RJyAXvRnZ4eQtcr3o2MA?pwd=6666) [夸克](https://pan.quark.cn/s/0edfe68d4fbc?pwd=LyzT) [迅雷](https://pan.xunlei.com/s/VOzAdNjUephyxok0av3iuqVpA1?pwd=zdez#)：tvbox通常需要自备订阅，否则就是个空壳
