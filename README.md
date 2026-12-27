@@ -1700,6 +1700,7 @@
 - [HFS](https://pan.baidu.com/s/10R8T8JQ5dTea2vlj5rbsFQ?pwd=6666)：一个 Web 文件服务器 通过虚拟文件系统，可以共享文件夹、单个文件
 - [Openlist](https://pan.baidu.com/s/1y7JZM4sQPSoszNM7QQsKNg?pwd=6666)：Openlist桌面客户端
 - [视频播放器](https://pan.baidu.com/s/14F6BqVXV-Pwg9HZWbgkFNQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-ZuASzn6FIyfllrJ81OGVGA1?pwd=8rev#) [夸克](https://pan.quark.cn/s/40fd341508c7?pwd=8Nuc)
+  - 猫窝 Meow：基于 Vue 的跨平台开源影视播放器，支持 Android TV、手机、Windows、macOS、iOS、Web 和 NAS，集成 TVBox/CatVod/Fongmi 多源导入、弹幕、IPTV 直播、网盘片库、字幕、投屏、WebDAV 进度同步及 AI 助手。
   - UZN：自定义规则视频播放器
   - Animeko：支持云同步观看记录 (Bangumi)、多视频数据源、缓存、弹幕、以及更多功能，提供尽可能简单且舒适的追番体验
   - LLPlayer：专注于字幕功能的视频播放器，提供双字幕显示、AI 字幕生成、实时翻译、单词查询等语言学习相关功能，普通播放器中通常没有这些功能。
@@ -1986,6 +1987,7 @@
 - [下载工具](https://pan.baidu.com/s/1C20rjsMxOYp1lo4JWoODlg?pwd=6666)
   - Gopeed：多协议的高速下载工具
 - [视频播放器](https://pan.baidu.com/s/1T6ilCwp08p5QTM8Cudmc9g?pwd=6666)
+  - 猫窝 Meow：基于 Vue 的跨平台开源影视播放器，支持 Android TV、手机、Windows、macOS、iOS、Web 和 NAS，集成 TVBox/CatVod/Fongmi 多源导入、弹幕、IPTV 直播、网盘片库、字幕、投屏、WebDAV 进度同步及 AI 助手。
   - Kazumi：基于自定义规则的跨平台番剧采集APP，支持弹幕、实时超分辨率等
   - Cinetry：网络资源播放器，支持iptv、alist、openlist、webdav、cms、emby、jellyfin等自定义订阅
 - [直播](https://pan.baidu.com/s/1ytiA9u9RoHkWJK4icDnxlQ?pwd=6666)
@@ -2004,6 +2006,8 @@
 <details>
 <summary>💻 <strong>macOS</strong></summary>
 
+- [视频播放器](https://pan.baidu.com/s/1Vokddn4dmYt8DmRaBl3T9g?pwd=6666)
+  - 猫窝 Meow：基于 Vue 的跨平台开源影视播放器，支持 Android TV、手机、Windows、macOS、iOS、Web 和 NAS，集成 TVBox/CatVod/Fongmi 多源导入、弹幕、IPTV 直播、网盘片库、字幕、投屏、WebDAV 进度同步及 AI 助手。
 - [哔哩哔哩](https://pan.baidu.com/s/1XEtyEVfLMSH8TE7zPoWyGw?pwd=6666)
   - PiliPlus：使用Flutter开发的BiliBili第三方客户端
 - [音乐播放器](https://pan.baidu.com/s/1H8tZEyjeK0QFXkmkT7qccw?pwd=6666)
