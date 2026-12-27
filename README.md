@@ -1742,7 +1742,7 @@
   - 7-Zip：一款拥有极高压缩比的开源压缩软件
 - [Seelen UI](https://pan.baidu.com/s/16Vo652EU3yYzTXCEJHFwkQ?pwd=6666)：完全可定制的 Windows 10/11 桌面环境
 - [哔哩哔哩（第三方）](https://pan.baidu.com/s/1--ro9xh-wucNedmfdPupNg?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-j-qc4hGyeboI_F_3D_m_EA1?pwd=fuwk#) [夸克](https://pan.quark.cn/s/8b5cab49c9d4?pwd=1Z7T)
-- bilimiao：设计优雅功能完善的第三方哔哩哔哩客户端
+  - bilimiao：设计优雅功能完善的第三方哔哩哔哩客户端
   - PiliNara：PiliPlus 的第三方Fork版本，做了一些改动
   - 哔哩助理：基于 Windows App SDK 和 AI 构建的 BiliBili 第三方应用
   - wiliwili：专为手柄用户设计的第三方 B站 客户端
