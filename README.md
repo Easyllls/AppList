@@ -1979,6 +1979,8 @@
 <details>
 <summary>📱 <strong>iOS/iPadOS</strong></summary>
 
+- [音乐播放器](https://pan.baidu.com/s/1v8rDQhcgp7CXVZ2YdbJ-pg?pwd=6666)
+  - Coda：面向 macOS、iPhone 和 iPad 的原生 SwiftUI 开源音乐客户端，支持自定义音源插件、跨平台音乐库、逐字歌词、智能混音、离线播放和 iCloud 同步；主打无平台壁垒的音乐体验。
 - [哔哩哔哩](https://pan.baidu.com/s/1q4BT8V_ODyDn9EH_BBLktw?pwd=6666)
   - bilimiao：设计优雅功能完善的第三方哔哩哔哩客户端
   - PiliPlus：使用Flutter开发的BiliBili第三方客户端
@@ -2013,6 +2015,7 @@
 - [哔哩哔哩](https://pan.baidu.com/s/1XEtyEVfLMSH8TE7zPoWyGw?pwd=6666)
   - PiliPlus：使用Flutter开发的BiliBili第三方客户端
 - [音乐播放器](https://pan.baidu.com/s/1H8tZEyjeK0QFXkmkT7qccw?pwd=6666)
+  - Coda：面向 macOS、iPhone 和 iPad 的原生 SwiftUI 开源音乐客户端，支持自定义音源插件、跨平台音乐库、逐字歌词、智能混音、离线播放和 iCloud 同步；主打无平台壁垒的音乐体验。
   - KaMusic：基于 .NET 10 与 Avalonia 打造的轻量级跨平台第三方酷狗音乐客户端。注：“最好用、最轻量”是项目目标与设计方向。
   - LX Music：落雪音乐助手一个免费开源的音乐播放器
   - Listen 1：支持多平台音乐播放和搜索的移动音乐 App
