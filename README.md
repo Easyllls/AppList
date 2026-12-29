@@ -622,6 +622,7 @@
   - XMBOX
   - EasyBox
 - [直播](https://pan.baidu.com/s/1mlfsCHEHWH9wzUFf0g1_Kg?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-JvPc0_CiQL3rrUuEJuYWEA1?pwd=4cm2#) [夸克](https://pan.quark.cn/s/d62ffdf1bf47?pwd=6K7G)
+  - DTV：多平台直播轻量化桌面客户端，支持抖音、虎牙、快手、哔哩哔哩
   - 纯粹直播（Pure Live）：聚合多个第三方直播平台，并支持自定义直播源：Bilibili、虎牙直播（Huya）、斗鱼直播（Douyu）、快手（Kuaishou）、抖音（Douyin）、网易 CC 直播、Twitch、SOOP Live、自定义 M3U / M3U8 直播源
   - Simple Live：跨平台的聚合直播软件
   - ASeam
