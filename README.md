@@ -674,7 +674,8 @@
   - KernelSU Next：KernelSU 的增强分支，主打 更广泛的内核兼容性和更灵活的模块挂载方案。 
   - KernelSU：官方 KernelSU，主打 内核级 Root、稳定性和成熟的模块生态。 
   - Wild KSU：偏向 Root 隐藏、SUSFS 集成和多设备/老内核兼容 的 KernelSU 分支。 
-- [APatch](https://pan.baidu.com/s/1qv7tFBrWMOwLiCDCLFOG8Q?pwd=6666) [夸克](https://pan.quark.cn/s/cabf71ba5a18?pwd=bkmN) [迅雷](https://pan.xunlei.com/s/VOzSI2FzBWpIoyayU4Wgg9orA1?pwd=g95m#)
+- [APatch](https://pan.baidu.com/s/1TxrryoZBUvFWGlMcZdaSTA?pwd=6666) [夸克](https://pan.quark.cn/s/cabf71ba5a18?pwd=bkmN) [迅雷](https://pan.xunlei.com/s/VOzSI2FzBWpIoyayU4Wgg9orA1?pwd=g95m#)
+  - Aster：基于 KernelPatch 打造，把 Root 状态、内核模块（KPM）、系统模块（APM）与超级用户管理收进一套连贯的 Miuix 界面里。首页优先回答「当前 Root 是否可信」，而不是堆一张系统性能仪表盘。
   - FolkPatch：专注界面优化与功能扩展的 Root 管理工具，基于 KernelPatch 打造，在提供稳定 Root 能力的同时，带来全新的界面体验与 APM / KPM / 插件三层扩展体系。
   - APatch：基于 KernelPatch 的内核级 Root 方案，主打 KPM 内核模块、APM 模块以及无需内核源码即可修补 boot.img。 
   - APatch Next：APatch 的增强分支，延续 内核级 Root 与 KPM，并针对 兼容性、功能和新内核支持进行进一步改进。
