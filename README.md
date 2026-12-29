@@ -1896,6 +1896,7 @@
   - Notepad Next：轻量级、跨平台的开源文本编辑器
   - Notepad ++
 - [截屏与录屏](https://pan.baidu.com/s/1Pam5tZV_JdJD8giJM958yQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-hcEgKObKdnkKqddugllBeA1?pwd=73iy#) [夸克](https://pan.quark.cn/s/e628ef92b48a?pwd=GKB5)
+  - sniplite：一款基于 C / x86-64 汇编开发的极致轻量、快速开源截图贴图工具，支持区域截图、图片标注、窗口置顶、离线 OCR、长截图、取色、录屏及命令行与 MCP 自动化操作，无广告、无遥测，免额外运行库。
   - SnowAir：一套轻量的 Windows 截图与标注工具，覆盖截图、长截图、录屏、OCR 识别、翻译、标注与贴图等日常截图所需的一整套工具
   - Simple Screen Recorder：轻量级屏幕录制应用，可轻松捕获屏幕上的高质量视频和音频
   - Cap：Loom 的开源替代方案。它提供快速屏幕录制、精致的本地编辑、即时分享链接、评论、转录文本、数据分析、团队工作区、自定义域名、自定义 S3 存储，以及完整的自托管能力，让你在需要时拥有完全控制权。
