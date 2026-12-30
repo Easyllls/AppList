@@ -1155,7 +1155,7 @@
 - [隐藏应用列表](https://pan.baidu.com/s/1AtMLxiFXKezqI0eeWDkDsA?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzN-hNm4nkZ-2DPEQSBHbA0A1?pwd=9ssx#) [夸克](https://pan.quark.cn/s/00d4a0d3a728?pwd=87Rb)
   - 隐藏应用列表（HMA）
   - HMAL：第三方修改版HMA
-  - 隐秘空间
+  - 隐秘空间：可以将 App 全局“藏”起来或进行名称与图标伪装，达到类似 MIUI“手机分身”的效果，支持 Android 8.0–16（含三星 Android 15+ One UI 与 MIUI/澎湃 OS 适配）。
   - HMA OSS：隐藏你的应用列表、设置、安装包管理器等。它是 HMA 的一个分支（新版本已转为Zygisk注入，新版本可在Magisk 模块分类获取）
 - [我不是开发者](https://pan.baidu.com/s/1fqQN51z6-RgIZdx7wGXOPw?pwd=6666) [夸克](https://pan.quark.cn/s/ce66c0285fce?pwd=7Hwr)：隐藏开发者模式、USB 调试和无线调试。
 - [隐藏无障碍模式](https://pan.baidu.com/s/1K6QCudTPPfBCue5pSJEh7g?pwd=6666)
