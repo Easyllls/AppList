@@ -185,6 +185,7 @@
   - Blocker：安卓应用组件管理
     - Blocker 扩展包：Xposed模块，控制 SDK 初始化
 - [Shizuku及其工具集](https://pan.baidu.com/s/11GpcRDfzVe0Wnu-qBN44hw?pwd=6666)
+  - Shizuku-Next：基于 Shizuku 二次开发的增强分支，支持通过 ADB 或 Root 授权应用调用 Android 系统 API，兼容原版 Shizuku API。集成应用权限管理、防火墙、ADB 模块及自动化功能，并优化启动稳定性与 Material 3 用户界面。
   - Shevery：采用 Jetpack Compose 和 Material 3 构建的现代化 Shizuku 深度修改的 Android 系统权限管理工具。 它保留了 Shizuku 的 Binder 特权服务机制，同时增加了 Device Owner、Dhizuku 兼容、ADB 模块管理、AI Shell、自动化和安全防护等功能。
   - Canta：借助 Shizuku，让你无需 Root 即可卸载预装应用或用户安装的应用。它集成了 [Universal Debloat List（通用精简列表）为你提供相对安全的卸载建议。
   - Stellar：Shizuku 的深度定制版本，专为开发者提供更灵活、更强大的特权 API 框架。通过 ADB 无线调试或 Root 权限启动服务后，应用程序可以调用需要系统级权限的 API，而无需应用本身拥有 Root 权限。
