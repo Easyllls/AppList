@@ -1340,6 +1340,7 @@
   - 红薯猪手
   - 小红书+
 - [微信](https://pan.baidu.com/s/19gJIzQ_eb321uYIJz3PrNQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VOzt9eZU47t0DRLz38Ioz211A1?pwd=zb22#) [夸克](https://pan.quark.cn/s/c3b8965b11f9?pwd=bk4r)
+  - Nuke：微信 Xposed / Zygisk 模块。装好以后，微信设置页的搜索栏下方会多出一个「插件」分组，「Nuke」就在里面。（把同一个 APK 改名为 .zip，或在模块应用里导出「Zygisk安装包」。不需要另外安装 APK。）
   - 微信NewUI：给微信 8.0.79 / 8.0.81 换上 Material 3 Expressive 界面与液态玻璃： 通讯录 / 发现 / 我 三页完全自建，首页与聊天页是 GPU 实时模糊的玻璃。
   - Lokk：微信全能体验增强模块，提供消息保护、聊天增强、会话分组、界面美化、实用工具、在线插件扩展（本项目是 vip772/OKK 的开源二次修改版，由 lovkem1 独立维护，与原作者及官方项目无关联）
   - ZilinVchat：我的微信我做主，微信增强模块，提供消息防撤回、语音转发与倍速、聊天记录导出、批量已读及界面自定义等功能。
