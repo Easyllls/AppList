@@ -417,6 +417,7 @@
   - LeanType-一个开源、AI增强的输入法
 - [通知日历同步](https://pan.baidu.com/s/1MMoYCMA-2VbGhdTfFT7srQ?pwd=6666)：通过监听通知，将事件登记到您的日历中
 - [虚拟机与模拟器](https://pan.baidu.com/s/1uIATcaTqSkEnVg3Qx2zKqQ?pwd=6666)
+  - WinNative：基于 Wine、Box64/FEX 等技术的 Android Windows PC 游戏模拟器，支持运行 Windows 游戏、整合 Steam/Epic/GOG 游戏库、自定义图形驱动及性能优化，并提供多种厂商游戏性能策略适配版本
   - Eden：基于 Yuzu 的开源分支（fork）的 Switch 模拟器
   - Vectras VM：随时随地运行各种操作系统
 - [应用备份](https://pan.baidu.com/s/1TbR-s5-n6KPxyJE-ZE1APQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-OPK7mnqWXX4-7l8jp25FeA1?pwd=ytcc#) [夸克](https://pan.quark.cn/s/d551ba94ce5e?pwd=TG4H)
