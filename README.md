@@ -419,6 +419,7 @@
 - [虚拟机与模拟器](https://pan.baidu.com/s/1uIATcaTqSkEnVg3Qx2zKqQ?pwd=6666)
   - WinNative：基于 Wine、Box64/FEX 等技术的 Android Windows PC 游戏模拟器，支持运行 Windows 游戏、整合 Steam/Epic/GOG 游戏库、自定义图形驱动及性能优化，并提供多种厂商游戏性能策略适配版本
   - Eden：基于 Yuzu 的开源分支（fork）的 Switch 模拟器
+  - Driver Driver：跟踪多位作者发布的 Turnip 驱动，按作者保存 ZIP，记录每款游戏适用的版本。需在支持自定义驱动的模拟器中手动导入 · [GitHub](https://github.com/chosen-man/driver-driver)
   - Vectras VM：随时随地运行各种操作系统
 - [应用备份](https://pan.baidu.com/s/1TbR-s5-n6KPxyJE-ZE1APQ?pwd=6666) [迅雷](https://pan.xunlei.com/s/VP-OPK7mnqWXX4-7l8jp25FeA1?pwd=ytcc#) [夸克](https://pan.quark.cn/s/d551ba94ce5e?pwd=TG4H)
   - Restoid：现代化的、基于 root 权限的 Android 备份工具
