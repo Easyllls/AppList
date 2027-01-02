@@ -701,6 +701,7 @@
 
 实际上，大部分模块已兼容 KernelSU、APatch
 
+- [NukeApp-OSS](https://pan.baidu.com/s/1br_Ud4nVv3cSA57TR0_AMg?pwd=6666)：抖音功能增强Zygisk 模块。装好以后，抖音的设置页里会多出一行「NukeApp-OSS」，点进去是一百多项功能开关。
 - [CZero](https://pan.baidu.com/s/1N1B82rGp0QcpW7zQ26k6Ng?pwd=6666)：系统级清理优化，为常见的高频应用提供缓存清理，并涵盖后台压制、精细化压制、空文件夹清理、文件归类、F2FS 垃圾回收与 fstrim 等功能。
 - [Duck ToolBox](https://pan.baidu.com/s/1YJkk67fhBm3iUscJha8Fxg?pwd=6666)：支持 KernelSU、APatch 和 Magisk 的多功能 Root 模块，集成 Play Integrity、设备信息伪装、Tricky Store、Keybox 管理、RKP 认证及内核模块与 ZRAM 管理等工具。 
 - [Oh My Keymint](https://pan.baidu.com/s/1oj98ekUgDHI9Z2elLvilTw?pwd=6666)：一个完整的 Keystore 实现，完整实现了 AOSP 的 AIDL 接口，并参考了 AOSP 官方实现。理论上，这种方式能够降低检测器发现其行为与 AOSP 不一致的可能性，因此相比 TrickyStore 的 FOSS 分支或 TEESimulator 等其他基于 TrickyStore 的模块，能够实现更高的隐蔽性。
